@@ -1,12 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First GitHub Pages Site</title>
+    <title>My AI — Trợ lý cá nhân</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Hello, GitHub Pages!</h1>
-    <p>My first website hosted on GitHub.</p>
+    <div id="app">
+        <header class="app-header">
+            <div class="header-left">
+                <span class="logo">🤖</span>
+                <h1>My AI</h1>
+            </div>
+            <div class="header-right">
+                <span id="status" class="status status-loading">Đang khởi tạo…</span>
+                <button id="clear-btn" title="Xóa cuộc trò chuyện">🗑️</button>
+            </div>
+        </header>
+
+        <main id="chat-container" class="chat-container">
+            <div id="messages" class="messages">
+                <div class="welcome">
+                    <div class="welcome-icon">✨</div>
+                    <h2>Chào mừng đến với My AI</h2>
+                    <p>AI này chạy hoàn toàn trên trình duyệt của bạn. Không máy chủ, không API, không ai theo dõi.</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="input-area">
+            <div class="input-wrapper">
+                <textarea 
+                    id="user-input" 
+                    placeholder="Nhập tin nhắn… (Enter để gửi, Shift+Enter để xuống dòng)" 
+                    rows="1"
+                    disabled
+                ></textarea>
+                <button id="send-btn" disabled title="Gửi">
+                    <span id="send-icon">➤</span>
+                </button>
+            </div>
+            <p class="hint">Mô hình AI sẽ được tải trong lần đầu sử dụng. Hãy kiên nhẫn nhé.</p>
+        </footer>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
 </body>
 </html>
