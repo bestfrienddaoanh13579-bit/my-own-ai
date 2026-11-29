@@ -22,7 +22,7 @@ let currentBotText = '';
 
 // === Khởi tạo Worker ===
 function initWorker() {
-    worker = new Worker(new URL('./worker.js?v=2', import.meta.url), { type: 'module' });
+    worker = new Worker(new URL('./ai-core.js', import.meta.url), { type: 'module' });
 
     worker.onmessage = (event) => {
         const data = event.data;
